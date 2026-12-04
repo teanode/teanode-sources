@@ -145,8 +145,8 @@
       "description": "The person's conversations with Claude Code, cut down to what was said, and the notes it keeps in memory, read from its folder on their computer with jq.",
       "version": "1.0.1",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/claude-code/source.md",
-      "sha256": "a0893cb877e5af3d9b0f31ab7448dc7ab5bbf9f111042368386d1cb8654abc56",
-      "signature": "a9eMdDJJWuS8spcdkNONR/bCZwt5f0oDzrIda15Nq01SsbEDVazlAn9QBvqWldhE4mGbupSjF3ezZW0Pa6fCDA==",
+      "sha256": "d406524d18475744d9f37888c040d9a6d5c48baea17fa17367e7cdc981a1e024",
+      "signature": "94fUlyekmVc0c9LZUdHQYCnzlTPNxK16rnco1iKG/j3H3BhfJXdQAJGLQvVxwFXa1CKTlDF9DSW3Fd2n/gpeDw==",
       "tags": [
         "claude-code",
         "chat",
@@ -158,8 +158,8 @@
       "description": "The person's conversations with Codex, cut down to what was said, and the notes it keeps in memory, read from its folder on their computer with jq.",
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/codex/source.md",
-      "sha256": "186b5a8b73ac5d3789b3980ec2252dc1a90ed590af85ba6044ef0acb46fecf92",
-      "signature": "uHl/qtPgmTERpLD+EJWsZ3a1dAtbHFgj3/uYkOV1yIcbzZOamjKo1Aj1UXR1bY/Lp10gYmJmoA/ua/y19PsEAQ==",
+      "sha256": "a76e1fe655a3c81ab52480a1cdb0304b2dcdf5ef388cdb66c59a1d3a8e30c59e",
+      "signature": "adLad8ICT36Nn6x2/SXWCUeThPnoVh7GKqXG0Rim+6t6kbJPb9ufAyQiE7wKjZaG3+2FRJt334ifUL3crUpCCg==",
       "tags": [
         "codex",
         "chat",
