@@ -158,8 +158,8 @@
       "description": "The person's conversations with Codex, cut down to what was said, and the notes it keeps in memory, read from its folder on their computer with jq.",
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/codex/source.md",
-      "sha256": "30f1055c34b638cf77d946824e17d8364844401ec533ee2acd5ee7eb014fddb5",
-      "signature": "phF1YAUG5lIkigKNYmtgNuspVPL4SI9nKykfpjtV2qrk7Zi5tpfZmaTX6s3GqZTyWKOk8WNryxBETg1ohRr2Dw==",
+      "sha256": "a76e1fe655a3c81ab52480a1cdb0304b2dcdf5ef388cdb66c59a1d3a8e30c59e",
+      "signature": "adLad8ICT36Nn6x2/SXWCUeThPnoVh7GKqXG0Rim+6t6kbJPb9ufAyQiE7wKjZaG3+2FRJt334ifUL3crUpCCg==",
       "tags": [
         "codex",
         "chat",
