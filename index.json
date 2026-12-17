@@ -146,7 +146,7 @@
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/claude-code/source.md",
       "sha256": "5839bb28162e968f3bb12d46f821f7bff0099d521f4839584109982f50798be9",
-      "signature": "94fUlyekmVc0c9LZUdHQYCnzlTPNxK16rnco1iKG/j3H3BhfJXdQAJGLQvVxwFXa1CKTlDF9DSW3Fd2n/gpeDw==",
+      "signature": "s23xgE2vdyWzgrJqCgMgsrQOpIzL0lyNG0WtpmbVy44ev1iNGghj1hKQL8E6M6/DVaKuo3oKGoyVxEwaIA7nAA==",
       "tags": [
         "claude-code",
         "chat",
@@ -159,7 +159,7 @@
       "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/codex/source.md",
       "sha256": "14c01cc1e96c3e68eeccf9cf61ea94ce04bf1fa1265464d298cbb0536a774c44",
-      "signature": "adLad8ICT36Nn6x2/SXWCUeThPnoVh7GKqXG0Rim+6t6kbJPb9ufAyQiE7wKjZaG3+2FRJt334ifUL3crUpCCg==",
+      "signature": "IEhaL1wZZQUeArV+Pb12gT7rvs7HztQAQJzBwXQBLEWjuBiHidjIl1umZbr0oXIN787GhoeWyCm4Hhz9rn/2DQ==",
       "tags": [
         "codex",
         "chat",
