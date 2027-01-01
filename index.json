@@ -165,6 +165,32 @@
         "chat",
         "code"
       ]
+    },
+    {
+      "name": "antigravity",
+      "description": "Conversations with Antigravity, read from local CLI transcripts with jq.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/antigravity/source.md",
+      "sha256": "0d607da3a9c02d32eb0b70fe07966f7753c2925381164d904a17977c3a843179",
+      "signature": "Ayol7AZeykEgc8Ta59Uw1aaJKs6WNH9S4faNyjcr8iq3cMEGmLNcMAfU4Ds7Dp96bu9lN4JceY7GAhAESQ2hDw==",
+      "tags": [
+        "antigravity",
+        "chat",
+        "code"
+      ]
+    },
+    {
+      "name": "grok",
+      "description": "Conversations with Grok, read from local session updates with jq.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/grok/source.md",
+      "sha256": "34193272020fee3f2d50ca9c93b4102f86e024ea4c2e38648ac2d24e97cfe9fd",
+      "signature": "I4gAnljjCSU+bndmzi75hGR6Qswi4PuBcq43qYzVkewKEPSe8EDFsvRIeD2i29UYMET7O/DxTFc3Ix56m3HBCQ==",
+      "tags": [
+        "grok",
+        "chat",
+        "code"
+      ]
     }
   ]
 }
