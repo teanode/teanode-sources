@@ -184,7 +184,7 @@
       "description": "Conversations with Grok, read from local session updates with jq.",
       "version": "1.0.0",
       "url": "https://raw.githubusercontent.com/teanode/teanode-sources/main/sources/grok/source.md",
-      "sha256": "cedecbe9caeff9bae250e8ed0a80ae06411ce994ffd4be90217fbf37c2db020d",
+      "sha256": "34193272020fee3f2d50ca9c93b4102f86e024ea4c2e38648ac2d24e97cfe9fd",
       "signature": "",
       "tags": [
         "grok",
